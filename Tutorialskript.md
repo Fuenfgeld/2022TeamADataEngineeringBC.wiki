@@ -117,4 +117,17 @@ petl.todb(table, connection, 'tabellenname')
 
 ## DataVault
 
-tbd
+Der DataVault ist eine alternative Art und Weise der Datenhaltung im Zielsystem.
+
+Der aktuelle ETL Prozess hat folgende Nachteile:
+- Nicht alle Ursprungsdaten werden gespeichert, da bei der Transformation Daten mit einer schlechten Datenqualität entfernt werden und nicht zwangsweise alle Datenpunkt der Ursprungsdaten verwenden und daher behalten werden.
+- Wenn sich Daten ändern, muss der gesamte ETL Prozess für alle Daten erneut durchgeführt werden. Das ist bei großen Datenmengen schlecht.
+- Änderungen an den Daten können nicht nachverfolgt werden.
+
+Der DataVault entspricht daher einer unterschiedlichen Herangehensweise an sowohl die Datenmodelierung als auch die langfristige Datenaufbewahrung.
+
+Die Daten werden hierbei je nach Art der Daten in unterschiedlichen Schemas gespeichert. Alle Id-Schlüssel (e.g. eine Patientennummer) werden gruppiert gespeichert und Hubs genannt. Alle dazugehörigen Daten werden in einer Tabelle gespeichert und Satelites genannt. Jegliche Beziehungen unter den verschiedenen Entitäten werden wiederum in eigenen Tabellen gespeichert und Links genannt. Da keinerlei Bereinigung der Daten anfällt, sondern die Daten direkt aus dem Ursprungssystem übernommen werden, haben wir damit unser erstes Problem gelöst.
+
+Sollten nun neue Daten eingespielt werden, können diese Daten direkt in die Tabellen geladen werden, da es keinen Transformationschritt gibt und damit keine Integration von Daten aus verschiedenen Systemen stattgefunden hat. Somit wird das zweite Problem gelöst.
+
+Eine weitere Idee ist es, dass ein DataVault immer auch das Einspieldatum speichert. Auswertungen werden dann nur über die neusten Datensätze laufen gelassen. Die "veralteten" Daten beleiben daher im System erhalten und können nachträglich eingesehen werden. Somit können alle Änderungen nachverfolgt und unser drittes Problem gelöst werden.
