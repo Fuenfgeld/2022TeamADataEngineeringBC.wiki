@@ -119,7 +119,7 @@ petl.todb(table, connection, 'tabellenname')
 
 Der DataVault ist eine alternative Art und Weise der Datenhaltung im Zielsystem.
 
-Der aktuelle ETL Prozess hat folgende Nachteile:
+Der aktuelle ETL Prozess hat folgende Probleme:
 - Nicht alle Ursprungsdaten werden gespeichert, da bei der Transformation Daten mit einer schlechten Datenqualität entfernt werden und nicht zwangsweise alle Datenpunkt der Ursprungsdaten verwenden und daher behalten werden.
 - Wenn sich Daten ändern, muss der gesamte ETL Prozess für alle Daten erneut durchgeführt werden. Das ist bei großen Datenmengen schlecht.
 - Änderungen an den Daten können nicht nachverfolgt werden.
