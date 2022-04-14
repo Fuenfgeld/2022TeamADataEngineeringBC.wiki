@@ -9,6 +9,6 @@ Leider müssen wir immer wieder mit Wetterschwankungen oder Idee von Jeoremy kam
 
 ## Daten
 * Saatgut.csv
-* Maschinen.csv
-* Wetter.csv
-* Hofladen.csv
+* Maschinen.json
+* Wetter.sqlite
+* Hofladen.json
