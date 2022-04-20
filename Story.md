@@ -8,7 +8,10 @@ Die Agronomen müssen Jeoremy Clarksons bei der Beschaffung der richtigen Maschi
 Leider müssen wir immer wieder mit Wetterschwankungen oder Idee von Jeoremy kampfen, welche wir nur dem richtigen Umgang unserer Daten unter der Nutzung von PETL bekämpfen können.
 
 ## Daten
-* Saatgut.csv
+* Wasser.csv
+* Obst.csv
+* Gemuese.csv
+* Getreide.csv
 * Maschinen.json
 * Wetter.sqlite
 * Hofladen.json
