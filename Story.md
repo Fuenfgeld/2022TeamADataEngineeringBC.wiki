@@ -8,7 +8,7 @@ Die Agronomen müssen Jeremy Clarksons bei der Beschaffung der richtigen Maschin
 Leider müssen wir immer wieder mit Wetterschwankungen oder Idee von Jeremy kampfen, welche wir nur dem richtigen Umgang unserer Daten unter der Nutzung von PySpark bekämpfen können.
 
 ## Daten
-* Obst.json oder in Obst.csv
-* Gemuese.json oder in Gemuese.csv
-* Getreide.json oder in Getreide.csv
-* Getreide.json oder in Hofladen.csv
+Wir erzeugen und nutzen folgende Dateien
+* Fruits.csv
+* Vegetables.json
+* Corn.json
